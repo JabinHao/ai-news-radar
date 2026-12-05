@@ -1,19 +1,8 @@
 {
-  "generated_at": "2026-12-05T00:43:47.039462Z",
+  "generated_at": "2026-12-05T10:19:25.037434Z",
   "year_month": "2026-11",
-  "total_items": 2124,
+  "total_items": 2122,
   "items": [
-    {
-      "id": "bdbca9e247f21c1698311a32a736445e157e8149",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "App Store · 中国 iPhone 免费榜",
-      "title": "麦当劳McDonald's - 到店取餐 麦咖啡 麦乐送",
-      "url": "https://apps.apple.com/cn/app/%E9%BA%A6%E5%BD%93%E5%8A%B3mcdonalds-%E5%88%B0%E5%BA%97%E5%8F%96%E9%A4%90-%E9%BA%A6%E5%92%96%E5%95%A1-%E9%BA%A6%E4%B9%90%E9%80%81/id1054598922?uo=2",
-      "published_at": null,
-      "first_seen_at": "2026-02-19T13:39:23.868767Z",
-      "last_seen_at": "2026-11-30T18:13:21.572711Z"
-    },
     {
       "id": "9889aba0f599254b47ee47c5d69d464359dc6aed",
       "site_id": "tophub",
@@ -14761,17 +14750,6 @@
       "source": "七猫中文网 · 新书榜 ‧ 女生",
       "title": "崽崽下山，一家倒霉蛋都被我盘活了",
       "url": "https://www.qimao.com/shuku/13440642",
-      "published_at": null,
-      "first_seen_at": "2026-11-30T17:45:28.442598Z",
-      "last_seen_at": "2026-11-30T18:13:21.572711Z"
-    },
-    {
-      "id": "e7198e1feaffaa07cfd0f090990f3b51bee244ee",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "TapTap · 排行榜",
-      "title": "柚松屋",
-      "url": "https://www.taptap.cn/app/1007673",
       "published_at": null,
       "first_seen_at": "2026-11-30T17:45:28.442598Z",
       "last_seen_at": "2026-11-30T18:13:21.572711Z"
