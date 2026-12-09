@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T00:34:35.511175Z",
+  "generated_at": "2026-12-09T14:24:57.928988Z",
   "year_month": "2026-11",
-  "total_items": 2122,
+  "total_items": 2119,
   "items": [
     {
       "id": "9889aba0f599254b47ee47c5d69d464359dc6aed",
@@ -309,17 +309,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/anheuser-busch-inbev-unveils-reignite-000210041.html",
       "published_at": "2026-09-24T11:48:31.798000Z",
       "first_seen_at": "2026-09-24T12:48:17.546055Z",
-      "last_seen_at": "2026-11-30T18:13:21.572711Z"
-    },
-    {
-      "id": "a920bedca2d6dca881bedb0cf1c51ad2449954d2",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "App Store · 中国 iPhone 免费榜",
-      "title": "懂车帝-选买新车二手车",
-      "url": "https://apps.apple.com/cn/app/%E6%87%82%E8%BD%A6%E5%B8%9D-%E9%80%89%E4%B9%B0%E6%96%B0%E8%BD%A6%E4%BA%8C%E6%89%8B%E8%BD%A6/id1232131998?uo=2",
-      "published_at": null,
-      "first_seen_at": "2026-10-08T16:42:20.103351Z",
       "last_seen_at": "2026-11-30T18:13:21.572711Z"
     },
     {
@@ -12511,17 +12500,6 @@
       "last_seen_at": "2026-11-30T18:13:21.572711Z"
     },
     {
-      "id": "b13181c07129046d4028d42d12b77bd845da986e",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "快手 · 实时热榜",
-      "title": "超级棒棒糖",
-      "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E8%B6%85%E7%BA%A7%E6%A3%92%E6%A3%92%E7%B3%96&rankType=1",
-      "published_at": null,
-      "first_seen_at": "2026-11-30T17:45:28.442598Z",
-      "last_seen_at": "2026-11-30T18:13:21.572711Z"
-    },
-    {
       "id": "4fc4b76f0f2e7a0ea0329d273083303336c65025",
       "site_id": "tophub",
       "site_name": "TopHub",
@@ -22703,17 +22681,6 @@
       "source": "哔哩哔哩 · 全站日榜",
       "title": "死亡，是这次任务中最不需要在意的事情.丨年度最强恐游《鼹鼠》01",
       "url": "https://www.bilibili.com/video/av117688428987396",
-      "published_at": null,
-      "first_seen_at": "2026-11-30T17:45:28.442598Z",
-      "last_seen_at": "2026-11-30T17:45:28.442598Z"
-    },
-    {
-      "id": "ae9175a2b5f0456f6b62bd344364148f25667fc1",
-      "site_id": "tophub",
-      "site_name": "TopHub",
-      "source": "快手 · 实时热榜",
-      "title": "非凡之爱",
-      "url": "https://index.e.kuaishou.com/rank/hotDetail?keyword=%E9%9D%9E%E5%87%A1%E4%B9%8B%E7%88%B1&rankType=1",
       "published_at": null,
       "first_seen_at": "2026-11-30T17:45:28.442598Z",
       "last_seen_at": "2026-11-30T17:45:28.442598Z"
